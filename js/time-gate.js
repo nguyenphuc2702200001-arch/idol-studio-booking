@@ -3,9 +3,9 @@
  * MODULE KIỂM SOÁT THỜI GIAN VIỆT NAM (Asia/Ho_Chi_Minh, UTC+7)
  * ============================================================
  * Quy tắc bắt buộc:
- *  - Mở cổng:  00:00:00 Thứ 4 hàng tuần (UTC+7)
- *  - Đóng cổng: 18:30:00 Thứ 6 cùng tuần (UTC+7)
- *  - Ngoài khung giờ trên (18:30:01 Thứ 6 -> 23:59:59 Thứ 3 tuần sau): KHÓA FORM
+ *  - Mở cổng:  01:00:00 Thứ 4 hàng tuần (UTC+7)
+ *  - Đóng cổng: 19:00:00 Thứ 6 cùng tuần (UTC+7)
+ *  - Ngoài khung giờ trên (19:00:01 Thứ 6 -> 00:59:59 Thứ 3 tuần sau): KHÓA FORM
  *
  * Tất cả tính toán dùng Intl.DateTimeFormat với timeZone: 'Asia/Ho_Chi_Minh'
  * nên chính xác tuyệt đối bất kể thiết bị người dùng đang ở múi giờ nào.
