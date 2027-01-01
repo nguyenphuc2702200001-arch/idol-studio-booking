@@ -31,18 +31,18 @@ window.STUDIO_CONFIG = {
   gateSchedule: {
     timezone: 'Asia/Ho_Chi_Minh',
     openDay: 3, // Thứ 4
-    openHour: 0,
+    openHour: 1,
     openMinute: 0,
     openSecond: 0,
     closeDay: 5, // Thứ 6
-    closeHour: 18,
-    closeMinute: 30,
+    closeHour: 19,
+    closeMinute: 0,
     closeSecond: 0,
   },
 
   // Thông báo bắt buộc khi cổng đăng ký đóng
   closedMessage:
-    'Cổng đăng ký hiện đang đóng. Thời gian mở đăng ký định kỳ từ 00:00 Thứ 4 đến 18:30 Thứ 6 hàng tuần (giờ Việt Nam).',
+    'Cổng đăng ký hiện đang đóng. Thời gian mở đăng ký định kỳ từ 01:00 Thứ 4 đến 19:00 Thứ 6 hàng tuần (giờ Việt Nam).',
 
   // Đường dẫn Web App của Google Apps Script (để đồng bộ đơn lên Google Sheets & gửi email tự động).
   googleSheetsWebAppUrl: '',
