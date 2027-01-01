@@ -144,15 +144,15 @@
    */
   function getGateStatus(date = new Date()) {
     const cfg = (global.STUDIO_CONFIG && global.STUDIO_CONFIG.gateSchedule) || {
-      openDay: 3,
-      openHour: 0,
-      openMinute: 0,
-      openSecond: 0,
-      closeDay: 5,
-      closeHour: 18,
-      closeMinute: 30,
-      closeSecond: 0,
-    };
+  openDay: 3,
+  openHour: 1,
+  openMinute: 0,
+  openSecond: 0,
+  closeDay: 5,
+  closeHour: 19,
+  closeMinute: 0,
+  closeSecond: 0,
+};
 
     const p = getVietnamParts(date);
     const dayIndexMonStart = p.weekday === 0 ? 6 : p.weekday - 1; // Thứ 2 = 0 ... Chủ nhật = 6
